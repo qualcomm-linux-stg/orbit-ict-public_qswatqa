@@ -1,3 +1,4 @@
+218382: GitHub_CreatePRWithCRIDAndAddAdditionalCRIDToPRInTheMergeCommentsSectionBeforeMerge_CR2IsNotUpdated
 218380: GitHub_CreatePRWithoutCRIDAndMerge_CCRCannotBeAddedManually
 TC_218379 oss
 TC_218378 oss 2
