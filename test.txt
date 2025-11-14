@@ -1,3 +1,4 @@
+11106721 | testing with EL move to Ready   
 TC_218383 CR1 oss
 TC_218378 oss req
 218382: GitHub_CreatePRWithCRIDAndAddAdditionalCRIDToPRInTheMergeCommentsSectionBeforeMerge_CR2IsNotUpdated
